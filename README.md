@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **本仓库已合并，不再作为独立项目维护。**
+>
+> 请使用统一仓库：**[GFRIEND-Eunha-Yuju/1-plus-1.7](https://github.com/GFRIEND-Eunha-Yuju/1-plus-1.7)**。
+> 两个仓库原先保存完全相同的 V7 源码；[合并提交](https://github.com/GFRIEND-Eunha-Yuju/1-plus-1.7/commit/d20807b5e1a256911e334e7ce5c363c869872d57) 已保留双方发布历史。
+> 本仓库仅保留为只读迁移归档。下方为原始归档说明，Lean 源码未改写。
+
 # 1+1.745928 — V7 Lean 源码归档
 
 本目录保存原 V7 标签 `v7-verified-20261202` 中的全部 **4,622 个已跟踪 `.lean` 文件**，保留原相对目录结构。源码来自固定 Git 提交，不是从原仓库较早的当前工作区复制，也不混入后续 1+1.7433 版本。
