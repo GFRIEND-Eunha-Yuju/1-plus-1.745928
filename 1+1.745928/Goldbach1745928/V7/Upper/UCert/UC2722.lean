@@ -1,0 +1,14 @@
+import Goldbach1745928.V7.Upper.Num.UTree
+
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+
+namespace Goldbach1745928.V7.Upper.Num.UCert
+
+open Goldbach1745928.V7.Upper.Num
+
+def t2722 : UTree := .out
+
+theorem chk2722 : UTree.chk ⟨(151111655/805306368 : ℚ), (101265497/536870912 : ℚ), (19/384 : ℚ), (101265497/536870912 : ℚ), (610739363/3221225472 : ℚ), (19/192 : ℚ)⟩ t2722 = some 0 := by decide +kernel
+
+end Goldbach1745928.V7.Upper.Num.UCert
